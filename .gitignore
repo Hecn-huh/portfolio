@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+
+documentation/
+*.docx
+*.pdf
+
+*.ps1
+*screenshot*.py
+*screenshot*.js
+*screenshot*.bat
+*screenshot*.cmd
